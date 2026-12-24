@@ -10,8 +10,11 @@ Built with [Dioxus](https://dioxuslabs.com/) (Rust, runs natively on macOS, Linu
 
 ## Installation
 
+Download the build for your platform from
+[PublishKit's page](https://mayorana.ch/en/apps/publishkit), after a free sign-in.
+
 ### macOS (Apple Silicon)
-Download [`publishkit-macos-arm64.dmg`](https://mayorana.ch/downloads/publishkit/latest/publishkit-macos-arm64.dmg), open it, and drag **PublishKit** to Applications.
+Open `publishkit-macos-arm64.dmg` and drag **PublishKit** to Applications.
 Signed with Apple Developer ID and notarized — opens with a normal double-click.
 No admin rights? Drag it to the Applications folder in your home folder
 (`~/Applications`) instead.
@@ -21,13 +24,15 @@ Publishing shells out to Node.js. If you do not already have Node 18+, run the
 uses Homebrew if you have it, otherwise it puts Node.js in `~/.local/nodejs`.
 
 ### Windows
-Download **publishkit-setup.exe** from the [latest release](https://github.com/Bennekrouf/publishkit/releases/latest) and run it. The installer handles Node.js and WebView2 automatically.
+Run `publishkit-setup.exe`. The installer handles Node.js and WebView2 automatically.
 It installs for your account only, without admin rights; choose *Install for all
 users* in its first dialog for a machine-wide install.
 
 ### Linux (x86_64)
+In the folder you saved `publishkit-linux-x86_64.tar.gz` to:
+
 ```bash
-curl -L https://mayorana.ch/downloads/publishkit/latest/publishkit-linux-x86_64.tar.gz | tar xz
+tar xzf publishkit-linux-x86_64.tar.gz
 cd publishkit-linux-x86_64
 ./setup-linux.sh
 ./publishkit
